@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anthonyfocqs.github.io/permis-ou-declaration/sitemap.xml
